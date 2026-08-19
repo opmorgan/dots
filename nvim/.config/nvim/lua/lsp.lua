@@ -264,3 +264,14 @@ cmp.setup({
     end
 })
 
+
+return {
+	{ "jalvesaq/Nvim-R", branch = "master", ft = { "r", "rmd", "quarto" } },
+	{
+		"jalvesaq/cmp-nvim-r",
+		ft = { "r", "rmd", "quarto" },
+		config = function()
+			require("cmp_nvim_r").setup({})
+		end,
+	},
+}
