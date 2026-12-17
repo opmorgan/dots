@@ -25,11 +25,7 @@ Plug 'tpope/vim-repeat'
 Plug 'tomtom/tcomment_vim', {'branch': 'master'}
 
 "" LSP, autocompletion, linting, +
-"" TODO: switch to native LSP support
-" Plug 'neoclide/coc.nvim', {'branch': 'release'}
-" Plug 'w0rp/ale'
 Plug 'airblade/vim-gitgutter'
-" Plug 'github/copilot.vim'
 
 "" Jan 7 2023: switch to native LSP
 Plug 'williamboman/mason.nvim',
@@ -48,6 +44,8 @@ Plug 'hrsh7th/nvim-cmp'
 Plug 'saadparwaiz1/cmp_luasnip'
 Plug 'L3MON4D3/LuaSnip'
 Plug 'rafamadriz/friendly-snippets'
+"" Trouble: fancy error messages
+Plug 'folke/trouble.nvim'
 
 
 "" Multi-file search

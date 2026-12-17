@@ -3,6 +3,12 @@ colorscheme wal
 "" change error color
 hi Error ctermfg=black ctermbg=magenta
 
+"" Vinegar
+" Tell neovim to use explore mode instead of its new file mode
+nnoremap - <cmd>Explore<cr>
+let g:netrw_banner = 0
+
+
 "" Tcomment
 
 "" Status line
@@ -37,20 +43,6 @@ set laststatus=2
 
 "" Colorizer
 let g:colorizer_maxlines = 1000
-
-"" Ale
-let g:ale_sign_column_always = 1
-let g:ale_sign_error = '∙ '
-let g:ale_sign_warning = '! '
-" highlight ALEErrorSign ctermfg=yellow
-" highlight ALEWarningSign ctermfg=blue
-let g:ale_set_highlights = 0
-let g:ale_fixers = {'rmd': ['styler']}
-let g:ale_fixers = {'r': ['styler']}
-let g:ale_r_lintr_lint_package = 0
-" for r linting, install the coc-nvim extension:
-" CocInstall coc-r-lsp
-" dep: in R, install.packages('languageserver')
 
 "" fzf-vim
 "
