@@ -281,6 +281,7 @@ static Shortcut shortcuts[] = {
 	{ MODKEY,               XK_f,           externalpipe,   {.v = openurlcmd } },
 	{ MODKEY,               XK_y,           externalpipe,   {.v = copyurlcmd } },
 	{ MODKEY,               XK_o,           externalpipe,   {.v = copyoutput } },
+  { Mod4Mask|ShiftMask, XK_Return, newterm, {.i = 0} },
 };
 
 /*
