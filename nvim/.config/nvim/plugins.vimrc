@@ -1,5 +1,6 @@
 "" Wal
-colorscheme wal
+autocmd UIEnter * set notermguicolors | colorscheme wal
+
 "" change error color
 hi Error ctermfg=black ctermbg=magenta
 
