@@ -27,7 +27,6 @@ Plug 'tomtom/tcomment_vim', {'branch': 'master'}
 "" LSP, autocompletion, linting, +
 Plug 'airblade/vim-gitgutter'
 
-"" Jan 7 2023: switch to native LSP
 Plug 'williamboman/mason.nvim',
 Plug 'williamboman/mason-lspconfig.nvim'
 Plug 'neovim/nvim-lspconfig' " Must source after mason
@@ -39,13 +38,16 @@ Plug 'hrsh7th/cmp-cmdline'
 Plug 'hrsh7th/nvim-cmp'
 " Plug 'hrsh7th/cmp-vsnip'
 " Plug 'hrsh7th/vim-vsnip'
-" ""But, use luasnip instead of vsnip.
-
+" ""Use luasnip instead of vsnip.
 Plug 'saadparwaiz1/cmp_luasnip'
 Plug 'L3MON4D3/LuaSnip'
 Plug 'rafamadriz/friendly-snippets'
 "" Trouble: fancy error messages
 Plug 'folke/trouble.nvim'
+
+"" Special R plugin
+Plug 'jalvesaq/Nvim-R'
+Plug 'jalvesaq/cmp-nvim-r'
 
 
 "" Multi-file search

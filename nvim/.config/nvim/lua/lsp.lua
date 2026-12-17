@@ -29,10 +29,14 @@ require("mason-lspconfig").setup({
 -- Default config
 -- Mappings.
 -- See `:help vim.diagnostic.*` for documentation on any of the below functions
-local opts = { noremap=true, silent=true }
-vim.keymap.set('n', '<space>e', vim.diagnostic.open_float, opts)
---vim.keymap.set('n', '<space>q', vim.diagnostic.setloclist, opts)
---
+--in-line diagnositcs (disable to use Trouble instead):
+vim.diagnostic.config({
+  virtual_text = false,
+  virtual_lines = false,
+  signs = true,
+  severity_sort = true,
+})
+
 ----Trouble (diagnostics)
 require('trouble').setup({
   win = { wo = { wrap = true } },
@@ -50,8 +54,7 @@ vim.api.nvim_create_autocmd('LspAttach', {
   desc = 'LSP actions',
   callback = function()
     local bufmap = function(mode, lhs, rhs)
-      local opts = {buffer = true}
-      vim.keymap.set(mode, lhs, rhs, opts)
+      vim.keymap.set(mode, lhs, rhs, { buffer = true })
     end
 
     -- Displays hover information about the symbol under the cursor
@@ -87,16 +90,11 @@ vim.api.nvim_create_autocmd('LspAttach', {
   end
 })
 
+
+
+
 -- Settings shared by every server:
-
---in-line diagnositcs (disable and use Trouble instead):
-vim.diagnostic.config({
-  virtual_text = false,
-  virtual_lines = false,
-  signs = true,
-  severity_sort = true,
-})
-
+--
 -- tell servers nvim-cmp can handle completion
 vim.lsp.config('*', {
   capabilities = require('cmp_nvim_lsp').default_capabilities(),
