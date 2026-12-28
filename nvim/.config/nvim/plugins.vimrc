@@ -1,4 +1,5 @@
 "" Wal
+set nottyfast
 autocmd UIEnter * set notermguicolors | colorscheme wal
 
 "" change error color

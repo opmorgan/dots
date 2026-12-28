@@ -165,3 +165,6 @@ alias b2='echo -e "enter brightness:\n"; read val; xrandr  --output HDMI-A-1  --
 ## (or holding escape while plugging in the keyboard)  before flashing. Run this command from
 ## bin/qmkfirmware/, with sudo.
 alias flash='make dztech/dz60rgb:custom:flash'
+
+## Fix for nvim warning: Terminal did not respond to DSR request for 'background' color. Startup may be slower. :help 'ttyfa'
+#export NVIM_NOTTYFAST="1 nvim"
